@@ -10,8 +10,6 @@ This python script reads from the selected path and loads a lesion segmentation 
 
 <pre><code>save_path</code></pre>
 
-As an output, the graph result should look like this:
+As an output, the table can be used to generate graphs using the Latex source also added here. As a result, graphs should look like this:
 
 ![image](https://user-images.githubusercontent.com/32575426/66067725-2d187a00-e51a-11e9-97f1-86fd44b7c730.PNG)
-
-![total_loss](https://user-images.githubusercontent.com/32575426/65988245-75ba2f80-e455-11e9-8260-5b6f81b362a1.png)
