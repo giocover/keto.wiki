@@ -1,4 +1,6 @@
-This python script reads from the selected path and loads a lesion segmentation file and a CT image. As a result, it computes the total volume of the lesion per subject and outputs a bar graph with all results. 
+This python script reads from the selected path and loads a lesion segmentation file and a CT image. As a result, it computes the total volume of the lesion per subject and outputs a table with all results. The table should look like this:
+
+![image_2](https://user-images.githubusercontent.com/32575426/66068037-d7909d00-e51a-11e9-9981-2c0ac6568791.PNG)
 
 * To add the path, the following variable should be altered:
 
